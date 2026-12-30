@@ -3,6 +3,8 @@
 O'zbekistondagi avtomobil yo'llarini xavfsizroq, sifatliroq va qulayroq qilishga qaratilgan ochiq loyiha. Bu yerda muammolar, takliflar va ma'lumotlar bir joyga to'planadi.
 
 > **Holati:** boshlang'ich bosqich. Loyiha rasmiy davlat dasturi emas.
+>
+> **Birinchi hudud:** Sirdaryo viloyati ([muammolar jadvali](sirdaryo/muammolar.csv))
 
 ## Maqsad
 
