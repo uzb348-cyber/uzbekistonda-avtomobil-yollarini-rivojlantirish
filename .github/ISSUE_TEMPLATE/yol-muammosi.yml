@@ -1,0 +1,58 @@
+name: Yo'l muammosi
+description: Yo'ldagi muammo yoki taklif haqida xabar berish
+title: "[Muammo] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Yozuv hammaga ko'rinadi. Odamlarning yuzi, avtomobil raqami, telefon raqami va uy manzilini joylamang.
+        Suratni transport boshqarayotganda olmang.
+  - type: input
+    id: joy
+    attributes:
+      label: Joy
+      description: Viloyat, tuman, yo'l yoki ko'cha nomi
+    validations:
+      required: true
+  - type: dropdown
+    id: tur
+    attributes:
+      label: Muammo turi
+      options:
+        - Yo'l qoplamasi
+        - Materiallar yetishmasligi
+        - Xavfsizlik
+        - Piyodalar va velosipedchilar
+        - Tirbandlik
+        - Qishloq yo'llari
+        - Suv qochirish
+        - Boshqa
+    validations:
+      required: true
+  - type: textarea
+    id: muammo
+    attributes:
+      label: Muammo
+      description: Nima bo'lgan va qachondan beri?
+    validations:
+      required: true
+  - type: dropdown
+    id: xavf
+    attributes:
+      label: Xavf darajasi
+      options:
+        - Past
+        - O'rta
+        - Yuqori
+    validations:
+      required: true
+  - type: textarea
+    id: taklif
+    attributes:
+      label: Taklif
+      description: Qanday hal qilish mumkin?
+  - type: textarea
+    id: manba
+    attributes:
+      label: Surat yoki manba
+      description: Surat, havola yoki hujjat, sanasi bilan
